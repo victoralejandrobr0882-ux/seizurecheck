@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.0.1](https://github.com/martinfrancois/seizurecheck/compare/v1.0.0...v1.0.1) (2026-12-31)
+
+
+### Bug Fixes
+
+* **decode:** give an MP4 file with bytes after its last box its verdict ([d010e64](https://github.com/martinfrancois/seizurecheck/commit/d010e64d7881ebb25b1af58f9d395bf4a8e9dc85)), refs [#1124](https://github.com/martinfrancois/seizurecheck/issues/1124)
+* **decode:** refuse a cut file whose boxes cannot be read, also with `--to` ([e475542](https://github.com/martinfrancois/seizurecheck/commit/e475542c0897d4a0eafc074abc1f3c0f5170b6c0)), refs [#1246](https://github.com/martinfrancois/seizurecheck/issues/1246)
+* **decode:** use ASF picture times for MPEG-2 video ([b766927](https://github.com/martinfrancois/seizurecheck/commit/b76692730f5f6665cd67d5a3113bc02c0c005c8f)), refs [#1159](https://github.com/martinfrancois/seizurecheck/issues/1159)
+
 ## [1.0.0](https://github.com/martinfrancois/seizurecheck/compare/v0.7.1...v1.0.0) (2026-12-30)
 
 
